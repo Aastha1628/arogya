@@ -1,0 +1,308 @@
+:root {
+  --brand: #00695c;
+  --brand-700: #00514a;
+  --accent: #26a69a;
+  --muted: #6b6b6b;
+  --card-bg: #ffffff;
+  --glass: rgba(255, 255, 255, 0.06);
+  --radius: 12px;
+}
+
+.login-page * {
+  box-sizing: border-box;
+}
+
+.login-page, .login-page html, .login-page body {
+  height: 100%;
+  margin: 0;
+  font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, 0.04), rgba(0, 0, 0, 0.02)),
+    linear-gradient(135deg, #e8f6f4, #f1fbfa);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #122;
+}
+
+.login-page .center {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+}
+
+.login-page .card {
+  width: 960px;
+  max-width: 96%;
+  display: flex;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(16, 24, 40, 0.12);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.95));
+  transition: transform 0.25s ease;
+}
+
+.login-page .card:focus-within {
+  transform: translateY(-4px);
+}
+
+.login-page .hero {
+  flex: 1.1;
+  background:
+    linear-gradient(180deg, rgba(2, 128, 120, 0.06), rgba(38, 166, 154, 0.06));
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+  min-width: 280px;
+}
+
+.login-page .logo-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.login-page .logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--brand), var(--accent));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 700;
+  font-size: 20px;
+  box-shadow: 0 6px 18px rgba(0, 105, 92, 0.12);
+}
+
+.login-page h1 {
+  margin: 0;
+  font-size: 20px;
+  color: var(--brand-700);
+}
+
+.login-page p.lead {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  max-width: 320px;
+}
+
+.login-page .illustration {
+  margin-top: 6px;
+  width: 100%;
+  max-width: 360px;
+  opacity: 0.98;
+  filter: drop-shadow(0 8px 28px rgba(6, 78, 70, 0.06));
+  align-self: flex-start;
+}
+
+.login-page .forms {
+  flex: 1;
+  padding: 28px 30px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.98), #fff);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  justify-content: center;
+}
+
+.login-page .tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.login-page .tab {
+  cursor: pointer;
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--muted);
+  background: transparent;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.login-page .tab.active {
+  background: var(--brand);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(2, 128, 120, 0.12);
+  border-color: rgba(0, 0, 0, 0.03);
+}
+
+.login-page form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: stretch;
+}
+
+.login-page .field {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.login-page label {
+  font-size: 13px;
+  color: #345;
+  margin-bottom: 6px;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.login-page input[type="text"],
+.login-page input[type="email"],
+.login-page input[type="password"] {
+  padding: 12px 40px 12px 12px;
+  border: 1px solid #e3e6ea;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: box-shadow 0.12s, border-color 0.12s;
+  background: transparent;
+}
+
+.login-page input:focus {
+  border-color: var(--brand);
+  box-shadow: 0 6px 18px rgba(2, 128, 120, 0.06);
+}
+
+.login-page .icon {
+  position: absolute;
+  right: 10px;
+  top: 34px;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.login-page .icon:hover {
+  opacity: 0.8;
+}
+
+.login-page .help {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: -4px;
+}
+
+.login-page .error {
+  color: #b00020;
+  font-size: 12px;
+  margin-top: 6px;
+  min-height: 16px;
+}
+
+.login-page .btn {
+  display: inline-block;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(90deg, var(--brand), var(--brand-700));
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.12s, transform 0.12s;
+  box-shadow: 0 8px 24px rgba(0, 105, 92, 0.12);
+}
+
+.login-page .btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.login-page .btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.login-page .secondary {
+  background: transparent;
+  color: var(--brand);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  font-weight: 600;
+}
+
+.login-page .muted-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.login-page .inline-link {
+  color: var(--brand);
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  transition: opacity 0.2s ease;
+}
+
+.login-page .inline-link:hover {
+  opacity: 0.8;
+}
+
+.login-page .strength {
+  height: 8px;
+  background: #f1f3f4;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-top: 6px;
+}
+
+.login-page .strength > i {
+  display: block;
+  height: 100%;
+  width: 0%;
+  transition: width 0.25s ease, background 0.25s;
+}
+
+.login-page .notice {
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.login-page .notice.success {
+  background: #eafaf6;
+  color: #056a55;
+  border: 1px solid rgba(6, 106, 85, 0.08);
+}
+
+.login-page .notice.error {
+  background: #fff0f1;
+  color: #8a1f2b;
+  border: 1px solid rgba(186, 0, 24, 0.06);
+}
+
+@media (max-width: 800px) {
+  .login-page .card {
+    flex-direction: column;
+  }
+  
+  .login-page .hero {
+    order: 2;
+    padding: 20px;
+    align-items: flex-start;
+  }
+  
+  .login-page .illustration {
+    max-width: 260px;
+  }
+}
